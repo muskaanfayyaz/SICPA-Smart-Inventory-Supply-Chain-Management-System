@@ -24,10 +24,8 @@
 | Muskaan Fayyaz | F25BSE007 |
 | Musfirah Muqaddas | F25BSE023 |
 | Fatima Khan | F25BSE036 |
-| Rahima Kaleem | ID to be verified |
+| Rahima Kaleem | F25BSE042 |
 | Maisha Musa | F25BSE046 |
-
-> **Information status:** Rahima Kaleem's university ID could not be verified from the supplied project information and must be added before final academic submission.
 
 ## Executive Summary
 
@@ -608,7 +606,6 @@ The following responsibilities describe the proposed presentation division of wo
 
 ## 11.1 Missing Information
 
-- Rahima Kaleem's university ID must be verified and added.
 - No photographs or additional supporting documents were supplied with the project prompt.
 - No direct interview transcript or separate company policy document was supplied.
 
@@ -661,7 +658,7 @@ No confidential company data or unsupported management statements are included.
 | Muskaan Fayyaz | F25BSE007 |
 | Musfirah Muqaddas | F25BSE023 |
 | Fatima Khan | F25BSE036 |
-| Rahima Kaleem | To be verified |
+| Rahima Kaleem | F25BSE042 |
 | Maisha Musa | F25BSE046 |
 
 ## Appendix D: Proposed System Modules
