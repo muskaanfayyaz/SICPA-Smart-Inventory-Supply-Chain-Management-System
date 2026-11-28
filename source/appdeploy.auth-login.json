@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "google",
+    "apple",
+    "x",
+    "email"
+  ],
+  "headline": "SICPA Smart Inventory",
+  "subtitle": "Secure access to the academic inventory and supply-chain prototype.",
+  "style": {
+    "mode": "light",
+    "accentColor": "#087f78",
+    "backgroundColor": "#f3f6f6",
+    "panelColor": "#ffffff",
+    "textColor": "#182a35",
+    "fontFamily": "DM Sans, sans-serif",
+    "borderRadius": 8
+  }
+}

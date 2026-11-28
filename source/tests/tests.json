@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Owner sign-in, workspace provisioning and session restoration",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "AppDeploy authentication",
+      "automatic application-owner role",
+      "unassigned-user access explanation",
+      "protected workspace",
+      "session persistence after refresh",
+      "logout"
+    ],
+    "description": "Verifies the application owner receives the platform owner role and that signed-in sessions restore before protected data loads.",
+    "steps": [
+      "Sign in with the verified AppDeploy account that owns this application",
+      "Open the operational overview",
+      "Refresh the browser",
+      "Navigate to Inventory",
+      "Sign out"
+    ],
+    "expected": "The owner sees the dashboard and permitted modules after sign-in and refresh; after sign-out protected application data is no longer visible."
+  },
+  {
+    "name": "Inventory CRUD and safe stock movement",
+    "viewport": "desktop",
+    "covers": [
+      "inventory creation",
+      "inventory editing",
+      "duplicate item ID prevention",
+      "stock-in transaction",
+      "stock-out transaction",
+      "insufficient stock rejection",
+      "atomic balance update",
+      "audit history",
+      "persistence after refresh"
+    ],
+    "description": "Checks that inventory records persist and stock balances change only through validated, recorded movements.",
+    "steps": [
+      "Create an item with a unique ID and valid initial quantities",
+      "Edit its description and reorder level",
+      "Record a Stock In movement",
+      "Verify the balance increases",
+      "Record a Stock Out movement within available stock",
+      "Attempt a Stock Out larger than the remaining available quantity",
+      "Refresh and inspect the item and movement history"
+    ],
+    "expected": "The item and valid movements persist, balances reconcile, and the excessive Stock Out is rejected without changing inventory."
+  },
+  {
+    "name": "Role provisioning and procurement approval boundary",
+    "viewport": "desktop",
+    "covers": [
+      "owner team member list",
+      "staff invitation",
+      "invite acceptance",
+      "role assignment",
+      "staff procurement request creation",
+      "manager approval",
+      "self-approval prevention",
+      "rejection reason validation",
+      "backend role enforcement"
+    ],
+    "description": "Verifies team invitations provision the requested role and only authorized managers can approve procurement requests.",
+    "steps": [
+      "As the application owner, invite a separate verified account as Inventory Staff",
+      "Sign in as the invited account and accept the invitation",
+      "Create and submit a procurement request",
+      "Verify the staff account cannot access Team administration or approve requests",
+      "Sign in as a separate Supervisor / Manager and approve a different submitted request",
+      "Verify the request status, approver and decision timestamp"
+    ],
+    "expected": "The invitee receives only the assigned role, protected team and approval actions reject insufficient permissions, and an authorized manager's decision is recorded."
+  },
+  {
+    "name": "Low-stock acknowledgement and verified delivery receipt",
+    "viewport": "desktop",
+    "covers": [
+      "reorder threshold alert",
+      "alert acknowledgement",
+      "procurement-to-delivery linkage",
+      "partial goods receipt",
+      "inventory increases only on receipt",
+      "delivery status transition",
+      "audit trail"
+    ],
+    "description": "Checks that alerts can be acknowledged and that a partial or complete receipt atomically updates delivery, procurement and inventory records.",
+    "steps": [
+      "Reduce a demonstration item's stock below its reorder threshold using a stock movement",
+      "Open Low Stock Alerts and acknowledge the item",
+      "Create a procurement request and link a delivery to it",
+      "Record a partial goods receipt",
+      "Verify inventory increased only by the received quantity and the delivery is Partially Received",
+      "Record the remaining quantity and verify delivery and procurement completion"
+    ],
+    "expected": "The alert acknowledgement is retained, receipt quantities reconcile, and inventory changes only when the goods receipt transaction commits."
+  },
+  {
+    "name": "Reports and mobile workspace usability",
+    "viewport": "mobile",
+    "covers": [
+      "database-backed report totals",
+      "CSV export",
+      "responsive sidebar",
+      "mobile dashboard cards",
+      "mobile data table overflow",
+      "login responsive layout"
+    ],
+    "description": "Verifies that report values reflect stored data and the core workspace remains usable at a 375px viewport.",
+    "steps": [
+      "Open Reports & Analytics on a 375px-wide viewport",
+      "Compare inventory and movement totals with the stored records",
+      "Export the inventory CSV report",
+      "Open the navigation drawer and switch to Inventory",
+      "Search for a demonstration item"
+    ],
+    "expected": "Report figures match stored records, the CSV downloads, and mobile navigation and inventory search remain usable without page-level horizontal overflow."
+  }
+]
