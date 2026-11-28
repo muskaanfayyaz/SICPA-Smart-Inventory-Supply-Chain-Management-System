@@ -598,11 +598,13 @@ The following responsibilities describe the proposed presentation division of wo
 
 | Member | Presentation Responsibility |
 |---|---|
-| Muskaan Fayyaz | Project introduction, organizational context, and company visit |
+| Muskaan Fayyaz | Project introduction, organizational context, company visit, and software solution development |
 | Musfirah Muqaddas | Interview findings, problem analysis, and problem-to-system mapping |
 | Fatima Khan | System workflow, core modules, and stock transaction process |
 | Rahima Kaleem | Roles, accountability, and visit documentation |
 | Maisha Musa | Expected organizational value, implementation plan, and conclusion |
+
+Muskaan Fayyaz is specifically credited with building the Smart Inventory & Supply Chain Management System software solution.
 
 ## 11.1 Missing Information
 
